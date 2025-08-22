@@ -158,4 +158,4 @@ Source: https://www.kaggle.com/datasets/odedgolden/movielens-1m-dataset
 Abid Ali Atif
 📍 Faisalabad, Pakistan
 📧 abidaliofficial321@gmail.com
-🌐 GitHub | Kaggle | LinkedIn
+🌐 Linkedin : https://www.linkedin.com/in/abid-ali-7a3022365/
